@@ -1,15 +1,15 @@
 [
   {
-    "data": "11/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
-    "filme": "Eu Sou o Rocky",
-    "genero": "Drama",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "Sala 1",
-    "horario": "13h30"
+    "filme": "Shrek (Relançamento)",
+    "genero": "Animação",
+    "classificacao": "Classificação Livre",
+    "sala": "2",
+    "horario": "10h30"
   },
   {
-    "data": "11/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Shrek (Relançamento)",
     "genero": "Animação",
@@ -18,70 +18,7 @@
     "horario": "14h00"
   },
   {
-    "data": "11/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "A Última Praia",
-    "genero": "Comédia Dramática",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "2",
-    "horario": "15h50"
-  },
-  {
-    "data": "11/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Feito Pipa",
-    "genero": "Drama",
-    "classificacao": "Classificação 14 Anos",
-    "sala": "Sala 2",
-    "horario": "16h10"
-  },
-  {
-    "data": "11/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Behemoth- Uma Vida Composta em Peças",
-    "genero": "Drama",
-    "classificacao": "Classificação 14 Anos",
-    "sala": "1",
-    "horario": "18h05"
-  },
-  {
-    "data": "11/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Tarkovsky – Tempo de Viagem",
-    "genero": "Drama",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "2",
-    "horario": "18h10"
-  },
-  {
-    "data": "11/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "You Can See Everything",
-    "genero": "Documentário",
-    "classificacao": "Classificação 14 Anos",
-    "sala": "2",
-    "horario": "19h40"
-  },
-  {
-    "data": "11/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Os Demônios",
-    "genero": "Terror/Drama",
-    "classificacao": "Classificação 18 Anos",
-    "sala": "1",
-    "horario": "20h35"
-  },
-  {
-    "data": "12/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Shrek (Relançamento)",
-    "genero": "Animação",
-    "classificacao": "Classificação Livre",
-    "sala": "2",
-    "horario": "10h30"
-  },
-  {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Vicentina Pede Desculpas",
     "genero": "Drama",
@@ -90,7 +27,7 @@
     "horario": "10h30"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Eu Sou o Rocky",
     "genero": "Drama",
@@ -99,7 +36,7 @@
     "horario": "13h30"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "A Última Praia",
     "genero": "Comédia Dramática",
@@ -108,7 +45,7 @@
     "horario": "15h50"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Feito Pipa",
     "genero": "Drama",
@@ -117,7 +54,7 @@
     "horario": "16h10"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Behemoth- Uma Vida Composta em Peças",
     "genero": "Drama",
@@ -126,7 +63,7 @@
     "horario": "18h05"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Tarkovsky – Tempo de Viagem",
     "genero": "Drama",
@@ -135,7 +72,7 @@
     "horario": "18h10"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "You Can See Everything",
     "genero": "Documentário",
@@ -144,7 +81,7 @@
     "horario": "19h40"
   },
   {
-    "data": "12/12/2026",
+    "data": "2026-12-12",
     "cinema": "Minas Tênis Clube",
     "filme": "Os Demônios",
     "genero": "Terror/Drama",
@@ -153,7 +90,7 @@
     "horario": "20h35"
   },
   {
-    "data": "13/12/2026",
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "Shrek (Relançamento)",
     "genero": "Animação",
@@ -162,88 +99,7 @@
     "horario": "10h30"
   },
   {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Vicentina Pede Desculpas",
-    "genero": "Drama",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "1",
-    "horario": "10h30"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Eu Sou o Rocky",
-    "genero": "Drama",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "Sala 1",
-    "horario": "13h30"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "A Última Praia",
-    "genero": "Comédia Dramática",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "2",
-    "horario": "15h50"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Feito Pipa",
-    "genero": "Drama",
-    "classificacao": "Classificação 14 Anos",
-    "sala": "Sala 2",
-    "horario": "16h10"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Behemoth- Uma Vida Composta em Peças",
-    "genero": "Drama",
-    "classificacao": "Classificação 14 Anos",
-    "sala": "1",
-    "horario": "18h05"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Tarkovsky – Tempo de Viagem",
-    "genero": "Drama",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "2",
-    "horario": "18h10"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "You Can See Everything",
-    "genero": "Documentário",
-    "classificacao": "Classificação 14 Anos",
-    "sala": "2",
-    "horario": "19h40"
-  },
-  {
-    "data": "13/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Os Demônios",
-    "genero": "Terror/Drama",
-    "classificacao": "Classificação 18 Anos",
-    "sala": "1",
-    "horario": "20h35"
-  },
-  {
-    "data": "15/12/2026",
-    "cinema": "Minas Tênis Clube",
-    "filme": "Eu Sou o Rocky",
-    "genero": "Drama",
-    "classificacao": "Classificação 12 Anos",
-    "sala": "Sala 1",
-    "horario": "13h30"
-  },
-  {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "Shrek (Relançamento)",
     "genero": "Animação",
@@ -252,7 +108,25 @@
     "horario": "14h00"
   },
   {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Vicentina Pede Desculpas",
+    "genero": "Drama",
+    "classificacao": "Classificação 12 Anos",
+    "sala": "1",
+    "horario": "10h30"
+  },
+  {
+    "data": "2026-12-13",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Eu Sou o Rocky",
+    "genero": "Drama",
+    "classificacao": "Classificação 12 Anos",
+    "sala": "Sala 1",
+    "horario": "13h30"
+  },
+  {
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "A Última Praia",
     "genero": "Comédia Dramática",
@@ -261,7 +135,7 @@
     "horario": "15h50"
   },
   {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "Feito Pipa",
     "genero": "Drama",
@@ -270,7 +144,7 @@
     "horario": "16h10"
   },
   {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "Behemoth- Uma Vida Composta em Peças",
     "genero": "Drama",
@@ -279,7 +153,7 @@
     "horario": "18h05"
   },
   {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "Tarkovsky – Tempo de Viagem",
     "genero": "Drama",
@@ -288,7 +162,7 @@
     "horario": "18h10"
   },
   {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
     "cinema": "Minas Tênis Clube",
     "filme": "You Can See Everything",
     "genero": "Documentário",
@@ -297,7 +171,79 @@
     "horario": "19h40"
   },
   {
-    "data": "15/12/2026",
+    "data": "2026-12-13",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Os Demônios",
+    "genero": "Terror/Drama",
+    "classificacao": "Classificação 18 Anos",
+    "sala": "1",
+    "horario": "20h35"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Eu Sou o Rocky",
+    "genero": "Drama",
+    "classificacao": "Classificação 12 Anos",
+    "sala": "Sala 1",
+    "horario": "13h30"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Shrek (Relançamento)",
+    "genero": "Animação",
+    "classificacao": "Classificação Livre",
+    "sala": "2",
+    "horario": "14h00"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "A Última Praia",
+    "genero": "Comédia Dramática",
+    "classificacao": "Classificação 12 Anos",
+    "sala": "2",
+    "horario": "15h50"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Feito Pipa",
+    "genero": "Drama",
+    "classificacao": "Classificação 14 Anos",
+    "sala": "Sala 2",
+    "horario": "16h10"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Behemoth- Uma Vida Composta em Peças",
+    "genero": "Drama",
+    "classificacao": "Classificação 14 Anos",
+    "sala": "1",
+    "horario": "18h05"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "Tarkovsky – Tempo de Viagem",
+    "genero": "Drama",
+    "classificacao": "Classificação 12 Anos",
+    "sala": "2",
+    "horario": "18h10"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Minas Tênis Clube",
+    "filme": "You Can See Everything",
+    "genero": "Documentário",
+    "classificacao": "Classificação 14 Anos",
+    "sala": "2",
+    "horario": "19h40"
+  },
+  {
+    "data": "2026-12-15",
     "cinema": "Minas Tênis Clube",
     "filme": "O Amor Não Tira Férias (Relançamento)",
     "genero": "Comédia Romântica",
@@ -306,7 +252,7 @@
     "horario": "20h35"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "Eu Sou o Rocky",
     "genero": "Drama",
@@ -315,7 +261,7 @@
     "horario": "13h30"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "Shrek (Relançamento)",
     "genero": "Animação",
@@ -324,7 +270,7 @@
     "horario": "14h00"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "A Última Praia",
     "genero": "Comédia Dramática",
@@ -333,7 +279,7 @@
     "horario": "15h50"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "Feito Pipa",
     "genero": "Drama",
@@ -342,7 +288,7 @@
     "horario": "16h10"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "Behemoth- Uma Vida Composta em Peças",
     "genero": "Drama",
@@ -351,7 +297,7 @@
     "horario": "18h05"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "Tarkovsky – Tempo de Viagem",
     "genero": "Drama",
@@ -360,7 +306,7 @@
     "horario": "18h10"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "You Can See Everything",
     "genero": "Documentário",
@@ -369,7 +315,7 @@
     "horario": "19h40"
   },
   {
-    "data": "16/12/2026",
+    "data": "2026-12-16",
     "cinema": "Minas Tênis Clube",
     "filme": "Antes do Amanhecer (Relançamento)",
     "genero": "Romance",
