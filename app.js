@@ -1,24 +1,170 @@
-async function carregarFilmes() {
-  try {
-    const resposta = await fetch("./filmes.json");
+const els = {
+  lista: document.getElementById("lista-filmes"),
+  resumo: document.getElementById("resumo"),
+  busca: document.getElementById("busca-filme"),
+  cinema: document.getElementById("filtro-cinema"),
+  data: document.getElementById("filtro-data"),
+};
 
-    if (!resposta.ok) {
-      throw new Error(`Erro HTTP: ${resposta.status}`);
-    }
+let todasSessoes = [];
 
-    const filmes = await resposta.json();
-    renderizarFilmes(filmes);
-  } catch (erro) {
-    console.error("Falha ao carregar filmes.json:", erro);
+function escaparHtml(valor) {
+  return String(valor ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
+}
+
+function obterTitulo(item) {
+  return item.titulo ?? item.filme ?? "Filme sem título";
+}
+
+function preencherFiltros(sessoes) {
+  const cinemas = [...new Set(sessoes.map((s) => s.cinema).filter(Boolean))].sort();
+  const datas = [...new Set(sessoes.map((s) => s.data).filter(Boolean))].sort();
+
+  for (const c of cinemas) {
+    const opt = document.createElement("option");
+    opt.value = c;
+    opt.textContent = c;
+    els.cinema.appendChild(opt);
+  }
+
+  for (const d of datas) {
+    const opt = document.createElement("option");
+    opt.value = d;
+    opt.textContent = d;
+    els.data.appendChild(opt);
   }
 }
 
-function renderizarFilmes(filmes) {
-  const container = document.getElementById("lista-filmes");
+function filtrarSessoes() {
+  const termo = els.busca.value.trim().toLowerCase();
+  const cinemaSelecionado = els.cinema.value;
+  const dataSelecionada = els.data.value;
 
-  container.innerHTML = filmes
-    .map((filme) => `<li>${filme.titulo ?? filme}</li>`)
+  return todasSessoes.filter((item) => {
+    const bateFilme = !termo || String(obterTitulo(item)).toLowerCase().includes(termo);
+    const bateCinema = cinemaSelecionado === "todos" || item.cinema === cinemaSelecionado;
+    const bateData = dataSelecionada === "todas" || item.data === dataSelecionada;
+    return bateFilme && bateCinema && bateData;
+  });
+}
+
+function agruparPorFilme(sessoes) {
+  const mapaFilmes = new Map();
+
+  for (const s of sessoes) {
+    const nomeFilme = obterTitulo(s);
+
+    if (!mapaFilmes.has(nomeFilme)) {
+      mapaFilmes.set(nomeFilme, {
+        titulo: nomeFilme,
+        genero: s.genero ?? "",
+        classificacao: s.classificacao ?? "",
+        grupos: new Map(),
+      });
+    }
+
+    const entradaFilme = mapaFilmes.get(nomeFilme);
+    const chaveGrupo = `${s.data ?? ""}|${s.cinema ?? ""}|${s.sala ?? ""}`;
+
+    if (!entradaFilme.grupos.has(chaveGrupo)) {
+      entradaFilme.grupos.set(chaveGrupo, {
+        data: s.data ?? "",
+        cinema: s.cinema ?? "",
+        sala: s.sala ?? "",
+        horarios: [],
+      });
+    }
+
+    if (s.horario) {
+      entradaFilme.grupos.get(chaveGrupo).horarios.push(s.horario);
+    }
+  }
+
+  return [...mapaFilmes.values()];
+}
+
+function renderizar() {
+  const filtradas = filtrarSessoes();
+  const filmesAgrupados = agruparPorFilme(filtradas);
+
+  els.resumo.textContent = `${filmesAgrupados.length} filme(s) • ${filtradas.length} sessão(ões) exibida(s)`;
+
+  if (filmesAgrupados.length === 0) {
+    els.lista.innerHTML = `
+      <div class="estado-vazio">
+        Nenhuma sessão encontrada com os filtros atuais.
+      </div>
+    `;
+    return;
+  }
+
+  els.lista.innerHTML = filmesAgrupados
+    .map((f) => {
+      const badgesHtml = [
+        f.genero ? `<span class="badge badge-destaque">${escaparHtml(f.genero)}</span>` : "",
+        f.classificacao ? `<span class="badge">${escaparHtml(f.classificacao)}</span>` : "",
+      ]
+        .filter(Boolean)
+        .join("");
+
+      const blocosHtml = [...f.grupos.values()]
+        .map((g) => {
+          const horariosHtml = g.horarios
+            .map((h) => `<span class="horario-tag">${escaparHtml(h)}</span>`)
+            .join("");
+
+          return `
+            <div>
+              <div class="sessao-bloco-info">
+                <strong>${escaparHtml(g.cinema)}</strong> • Sala ${escaparHtml(g.sala)} • ${escaparHtml(g.data)}
+              </div>
+              <div class="horarios">${horariosHtml}</div>
+            </div>
+          `;
+        })
+        .join("");
+
+      return `
+        <article class="card-filme">
+          <h2 class="card-titulo">${escaparHtml(f.titulo)}</h2>
+          ${badgesHtml ? `<div class="badges">${badgesHtml}</div>` : ""}
+          <div class="sessoes-grupo">${blocosHtml}</div>
+        </article>
+      `;
+    })
     .join("");
 }
 
-carregarFilmes();
+async function iniciar() {
+  try {
+    const resposta = await fetch("./filmes.json");
+    if (!resposta.ok) {
+      throw new Error(`HTTP ${resposta.status}`);
+    }
+
+    const dados = await resposta.json();
+    todasSessoes = Array.isArray(dados) ? dados : (dados.filmes ?? []);
+
+    preencherFiltros(todasSessoes);
+    renderizar();
+  } catch (erro) {
+    console.error("Erro ao carregar filmes.json:", erro);
+    els.resumo.textContent = "Erro ao carregar dados.";
+    els.lista.innerHTML = `
+      <div class="estado-vazio">
+        Não foi possível carregar <code>./filmes.json</code> (${escaparHtml(erro.message)}).
+      </div>
+    `;
+  }
+}
+
+els.busca.addEventListener("input", renderizar);
+els.cinema.addEventListener("change", renderizar);
+els.data.addEventListener("change", renderizar);
+
+iniciar();
