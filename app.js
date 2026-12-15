@@ -21,6 +21,16 @@ function obterTitulo(item) {
   return item.titulo ?? item.filme ?? "Filme sem título";
 }
 
+function normalizarTitulo(titulo) {
+  return String(titulo ?? "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\s*\((leg|legendado|dub|dublado|3d|2d|imax|relancamento)\)\s*/gi, "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
 function formatarGenero(genero) {
   if (Array.isArray(genero)) {
     return genero.filter(Boolean).join(", ");
@@ -57,12 +67,12 @@ function preencherFiltros(sessoes) {
 }
 
 function filtrarSessoes() {
-  const termo = els.busca.value.trim().toLowerCase();
+  const termo = normalizarTitulo(els.busca.value);
   const cinemaSelecionado = els.cinema.value;
   const dataSelecionada = els.data.value;
 
   return todasSessoes.filter((item) => {
-    const bateFilme = !termo || String(obterTitulo(item)).toLowerCase().includes(termo);
+    const bateFilme = !termo || normalizarTitulo(obterTitulo(item)).includes(termo);
     const bateCinema = cinemaSelecionado === "todos" || item.cinema === cinemaSelecionado;
     const bateData = dataSelecionada === "todas" || item.data === dataSelecionada;
     return bateFilme && bateCinema && bateData;
@@ -73,18 +83,27 @@ function agruparPorFilme(sessoes) {
   const mapaFilmes = new Map();
 
   for (const s of sessoes) {
-    const nomeFilme = obterTitulo(s);
+    const tituloOriginal = obterTitulo(s);
+    const chaveFilme = normalizarTitulo(tituloOriginal);
 
-    if (!mapaFilmes.has(nomeFilme)) {
-      mapaFilmes.set(nomeFilme, {
-        titulo: nomeFilme,
+    if (!mapaFilmes.has(chaveFilme)) {
+      mapaFilmes.set(chaveFilme, {
+        titulo: tituloOriginal,
         genero: formatarGenero(s.genero),
         classificacao: s.classificacao ?? "",
         grupos: new Map(),
       });
     }
 
-    const entradaFilme = mapaFilmes.get(nomeFilme);
+    const entradaFilme = mapaFilmes.get(chaveFilme);
+
+    if (!entradaFilme.genero && s.genero) {
+      entradaFilme.genero = formatarGenero(s.genero);
+    }
+    if (!entradaFilme.classificacao && s.classificacao) {
+      entradaFilme.classificacao = s.classificacao;
+    }
+
     const chaveGrupo = `${s.data ?? ""}|${s.cinema ?? ""}|${s.sala ?? ""}|${s.idioma ?? ""}`;
 
     if (!entradaFilme.grupos.has(chaveGrupo)) {
@@ -193,7 +212,5 @@ async function iniciar() {
 els.busca.addEventListener("input", renderizar);
 els.cinema.addEventListener("change", renderizar);
 els.data.addEventListener("change", renderizar);
-
-
 
 iniciar();
