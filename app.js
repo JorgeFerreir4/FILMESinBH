@@ -167,7 +167,9 @@ function renderizar() {
 
 async function iniciar() {
   try {
-    const resposta = await fetch("./filmes.json");
+    const resposta = await fetch(`./filmes.json?v=${Date.now()}`, {
+      cache: "no-store",
+    });
     if (!resposta.ok) {
       throw new Error(`HTTP ${resposta.status}`);
     }
@@ -191,5 +193,7 @@ async function iniciar() {
 els.busca.addEventListener("input", renderizar);
 els.cinema.addEventListener("change", renderizar);
 els.data.addEventListener("change", renderizar);
+
+
 
 iniciar();
