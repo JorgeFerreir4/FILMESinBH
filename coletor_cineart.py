@@ -25,17 +25,39 @@ dados = json.loads(texto)
 
 
 
+#1. Carrega o filmes.json existente
+try:
+    with open("filmes.json", "r", encoding="utf-8") as f:
+        filmes_existentes = json.load(f)
+except FileNotFoundError:
+    filmes_existentes = []
+
+# 2. Adiciona um objeto por horário (mesmo padrão do seu JSON)
 for data, dia in dados.items():
-    for id_filme, filme in dia["FILMES"].items():
-            print(data, 
-                  filme["TITLE"]," | ",
-                  filme["DURATION"]," | ",
-                  filme["AGE"]," | ",
-                  filme["GENRES"])
+    for id_filme, filme in dia.get("FILMES", {}).items():
+        titulo = filme.get("TITLE")
+        genero = filme.get("GENRES")
+        classificacao = filme.get("AGE")
 
+        for id_sala, sala in filme.get("SALAS", {}).items():
+            nome_sala = sala.get("SALA")
+            idioma = sala.get("LEGENDA") or None
 
+            for h in sala.get("HORARIOS", []):
+                # Converte "14:30:01" -> "14h30"
+                horario_hhmm = h["HORARIO"][:5].replace(":", "h")
 
+                filmes_existentes.append({
+                    "data": data,
+                    "cinema": "Cineart",
+                    "titulo": titulo,
+                    "genero": genero,
+                    "classificacao": classificacao,
+                    "sala": nome_sala,
+                    "horario": horario_hhmm,
+                    "idioma": idioma
+                })
 
-
-#with open("cineart_bruto.json", "w", encoding="utf-8") as f:
-   # json.dump(dados, f, ensure_ascii=False, indent=2)
+# 3. Salva de volta no arquivo
+with open("filmes.json", "w", encoding="utf-8") as f:
+    json.dump(filmes_existentes, f, ensure_ascii=False, indent=2)

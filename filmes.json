@@ -258,5 +258,1475 @@
     "sala": "1",
     "horario": "20h35",
     "idioma": null
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Eu sou o Rocky",
+    "genero": "Drama",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "14h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Eu sou o Rocky",
+    "genero": "Drama",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "17h40",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Eu sou o Rocky",
+    "genero": "Drama",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "21h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Homem-Aranha: Um (Novo) Novo Dia (Versão Extendida)",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "20h20",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+    "genero": "Animação",
+    "classificacao": "Verifique a Classificação Indicativa",
+    "sala": "Sala 02",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+    "genero": "Animação",
+    "classificacao": "Verifique a Classificação Indicativa",
+    "sala": "Sala 02",
+    "horario": "16h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "O Nascimento de Cristo: ZERO D.C.",
+    "genero": null,
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "18h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 03",
+    "horario": "13h50",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 03",
+    "horario": "17h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 03",
+    "horario": "20h10",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 05",
+    "horario": "14h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 05",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 05",
+    "horario": "20h35",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Duna - Parte Três",
+    "genero": "Ficção-científica, Aventura, Ação",
+    "classificacao": "14",
+    "sala": "Sala 04",
+    "horario": "14h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Duna - Parte Três",
+    "genero": "Ficção-científica, Aventura, Ação",
+    "classificacao": "14",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Duna - Parte Três",
+    "genero": "Ficção-científica, Aventura, Ação",
+    "classificacao": "14",
+    "sala": "Sala 04",
+    "horario": "20h45",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "O Verão da Lata",
+    "genero": "Policial",
+    "classificacao": "18",
+    "sala": "Sala 06",
+    "horario": "14h20",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Os Farofeiros 3",
+    "genero": "Comédia",
+    "classificacao": "12",
+    "sala": "Sala 06",
+    "horario": "16h20",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Os Farofeiros 3",
+    "genero": "Comédia",
+    "classificacao": "12",
+    "sala": "Sala 06",
+    "horario": "18h35",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Os Farofeiros 3",
+    "genero": "Comédia",
+    "classificacao": "12",
+    "sala": "Sala 06",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Shrek (25º Aniversário)",
+    "genero": "Ação, Aventura, Comédia, Animação, Fantasia",
+    "classificacao": "Verifique a Classificação Indicativa",
+    "sala": "Sala 07",
+    "horario": "13h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "Shrek (25º Aniversário)",
+    "genero": "Ação, Aventura, Comédia, Animação, Fantasia",
+    "classificacao": "Verifique a Classificação Indicativa",
+    "sala": "Sala 07",
+    "horario": "15h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "One Piece: Aventura em Dobro",
+    "genero": "Aventura, Animação",
+    "classificacao": "14",
+    "sala": "Sala 07",
+    "horario": "17h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-15",
+    "cinema": "Cineart",
+    "titulo": "One Piece: Aventura em Dobro",
+    "genero": "Aventura, Animação",
+    "classificacao": "14",
+    "sala": "Sala 07",
+    "horario": "20h25",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "00h05",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "14h10",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "17h25",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Premier 1",
+    "horario": "20h40",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "00h05",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h20",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "00h05",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "14h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "17h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "00h05",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 05",
+    "horario": "00h05",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 05",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 05",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 05",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 06",
+    "horario": "00h05",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 06",
+    "horario": "20h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "00h05",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "13h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Os Farofeiros 3",
+    "genero": "Comédia",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "13h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Os Farofeiros 3",
+    "genero": "Comédia",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "18h35",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Duna - Parte Três",
+    "genero": "Ficção-científica, Aventura, Ação",
+    "classificacao": "14",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Duna - Parte Três",
+    "genero": "Ficção-científica, Aventura, Ação",
+    "classificacao": "14",
+    "sala": "Sala 04",
+    "horario": "20h45",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Shrek (25º Aniversário)",
+    "genero": "Ação, Aventura, Comédia, Animação, Fantasia",
+    "classificacao": "Verifique a Classificação Indicativa",
+    "sala": "Sala 06",
+    "horario": "13h20",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Enfeitiçadas: Bem-vindos a Hexe",
+    "genero": "Animação",
+    "classificacao": "Verifique a Classificação Indicativa",
+    "sala": "Sala 06",
+    "horario": "15h20",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-16",
+    "cinema": "Cineart",
+    "titulo": "Jogos Vorazes: Amanhecer na Colheita",
+    "genero": "Aventura",
+    "classificacao": "14",
+    "sala": "Sala 06",
+    "horario": "17h35",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-17",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-18",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-19",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-20",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-21",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-22",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "15h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 02",
+    "horario": "20h50",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "13h30",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "16h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 03",
+    "horario": "20h00",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "14h10",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "17h25",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 04",
+    "horario": "20h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "17h15",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-23",
+    "cinema": "Cineart",
+    "titulo": "Vingadores: Doutor Destino",
+    "genero": "Ação",
+    "classificacao": "12",
+    "sala": "Sala 07",
+    "horario": "20h30",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2026-12-29",
+    "cinema": "Cineart",
+    "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+    "genero": null,
+    "classificacao": null,
+    "sala": "Sala 04",
+    "horario": "14h00",
+    "idioma": "Legendado"
+  },
+  {
+    "data": "2027-01-20",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h40",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-21",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-21",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-22",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-22",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-23",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-23",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-24",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-24",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-25",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-25",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-26",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-26",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-27",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "16h15",
+    "idioma": "Dublado"
+  },
+  {
+    "data": "2027-01-27",
+    "cinema": "Cineart",
+    "titulo": "Nosso Lar 3 - Vida eterna",
+    "genero": null,
+    "classificacao": "10",
+    "sala": "Sala 03",
+    "horario": "18h45",
+    "idioma": "Dublado"
   }
 ]
