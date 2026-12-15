@@ -21,7 +21,23 @@ function obterTitulo(item) {
   return item.titulo ?? item.filme ?? "Filme sem título";
 }
 
+function formatarGenero(genero) {
+  if (Array.isArray(genero)) {
+    return genero.filter(Boolean).join(", ");
+  }
+  return String(genero ?? "").trim();
+}
+
+function formatarRotuloSala(sala) {
+  const texto = String(sala ?? "").trim();
+  if (!texto) return "";
+  return texto.toLowerCase().startsWith("sala ") ? texto : `Sala ${texto}`;
+}
+
 function preencherFiltros(sessoes) {
+  els.cinema.length = 1;
+  els.data.length = 1;
+
   const cinemas = [...new Set(sessoes.map((s) => s.cinema).filter(Boolean))].sort();
   const datas = [...new Set(sessoes.map((s) => s.data).filter(Boolean))].sort();
 
@@ -62,20 +78,21 @@ function agruparPorFilme(sessoes) {
     if (!mapaFilmes.has(nomeFilme)) {
       mapaFilmes.set(nomeFilme, {
         titulo: nomeFilme,
-        genero: s.genero ?? "",
+        genero: formatarGenero(s.genero),
         classificacao: s.classificacao ?? "",
         grupos: new Map(),
       });
     }
 
     const entradaFilme = mapaFilmes.get(nomeFilme);
-    const chaveGrupo = `${s.data ?? ""}|${s.cinema ?? ""}|${s.sala ?? ""}`;
+    const chaveGrupo = `${s.data ?? ""}|${s.cinema ?? ""}|${s.sala ?? ""}|${s.idioma ?? ""}`;
 
     if (!entradaFilme.grupos.has(chaveGrupo)) {
       entradaFilme.grupos.set(chaveGrupo, {
         data: s.data ?? "",
         cinema: s.cinema ?? "",
         sala: s.sala ?? "",
+        idioma: s.idioma ?? "",
         horarios: [],
       });
     }
@@ -114,15 +131,23 @@ function renderizar() {
 
       const blocosHtml = [...f.grupos.values()]
         .map((g) => {
-          const horariosHtml = g.horarios
+          const horariosOrdenados = [...g.horarios].sort();
+          const horariosHtml = horariosOrdenados
             .map((h) => `<span class="horario-tag">${escaparHtml(h)}</span>`)
             .join("");
 
+          const detalhes = [
+            `<strong>${escaparHtml(g.cinema)}</strong>`,
+            formatarRotuloSala(g.sala) ? escaparHtml(formatarRotuloSala(g.sala)) : "",
+            g.idioma ? escaparHtml(g.idioma) : "",
+            g.data ? escaparHtml(g.data) : "",
+          ]
+            .filter(Boolean)
+            .join(" • ");
+
           return `
             <div>
-              <div class="sessao-bloco-info">
-                <strong>${escaparHtml(g.cinema)}</strong> • Sala ${escaparHtml(g.sala)} • ${escaparHtml(g.data)}
-              </div>
+              <div class="sessao-bloco-info">${detalhes}</div>
               <div class="horarios">${horariosHtml}</div>
             </div>
           `;
