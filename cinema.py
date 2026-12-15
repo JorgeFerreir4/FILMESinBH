@@ -17,10 +17,10 @@ def coletar_minas():
 
     url = "https://minastenisclube.com.br/cultura/cinema/"
     resp = requests.get(url, headers = headers)
-
+    
     soup = BeautifulSoup(resp.text, 'html.parser')
     secaoPorDia = soup.select(".sessoes-dia")
-    #filmes = soup.select(".sessoes-dia .sessao-info")
+
     sessoes = []
 
     for secao in secaoPorDia:
