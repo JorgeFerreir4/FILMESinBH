@@ -16,6 +16,33 @@ headers = {
 resp = requests.get(url, params=params, headers=headers, timeout=15)
 resp.raise_for_status()
 dados = resp.json()
+dado = dados["dataResult"]
+cinema = dado["theaterName"]
+
+filmes = dado["movies"]
+
+for item in filmes:
+    #filme = item["movie"]
+    nome = item["movie"]["name"]
+    datas = item["dates"]
+    for data in datas:
+        dia = data["date"]
+        salas = data["rooms"]
+        print(dia, " | ")
+        print("\n")
+        for sala in salas:
+            sessoes = sala["sessions"]
+            for sessao in sessoes:
+                expirado = sessao["expired"]
+                horario = sessao["date"]
+                if(expirado == False):
+                    print(nome, " | ", horario)
+
+                    
+
+
+
+    
 
 with open("filmes do cinemark.json", "w", encoding="utf-8") as f:
     json.dump(dados, f, ensure_ascii=False, indent=2)
