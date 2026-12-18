@@ -83,6 +83,18 @@
           "trailerUrl": "https://youtu.be/vRq6txB8Ifo?si=RarMAaZPu8M4SVpz",
           "assets": [
             {
+              "url": "https://cdnim.prd.cineticket.com.br/asset/movie/9256/duna-parte-tres-trailer-desktop-5637c.png",
+              "resourceType": "desktop_trailer_image"
+            },
+            {
+              "url": "https://cdnim.prd.cineticket.com.br/asset/movie/9256/duna-parte-tres-trailer-mobile-5637c.png",
+              "resourceType": "mobile_trailer_image"
+            },
+            {
+              "url": "https://cdnim.prd.cineticket.com.br/asset/movie/9256/duna-parte-tres-trailer-tablet-5637c.png",
+              "resourceType": "tablet_trailer_image"
+            },
+            {
               "url": "https://youtu.be/vRq6txB8Ifo?si=RarMAaZPu8M4SVpz",
               "resourceType": "trailer_page_url"
             },
@@ -111,104 +123,6 @@
         },
         "dates": [
           {
-            "date": "2026-12-17T01:00:00",
-            "rooms": [
-              {
-                "number": 3,
-                "features": [
-                  1,
-                  7
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "18c427a3-7b56-47bb-bc56-20758c36b709",
-                    "date": "2026-12-17T13:00:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43604
-                  },
-                  {
-                    "id": "51014ecf-d760-4023-9e48-025624a973fd",
-                    "date": "2026-12-17T16:40:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43604
-                  },
-                  {
-                    "id": "bd2a4e2f-7124-4dcd-a24f-ece7f2f58d35",
-                    "date": "2026-12-17T20:20:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43604
-                  }
-                ]
-              },
-              {
-                "number": 6,
-                "features": [
-                  7
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "7bfc3968-1738-4f4b-8ab2-3803c8ecbbd7",
-                    "date": "2026-12-17T11:10:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 44816
-                  }
-                ]
-              },
-              {
-                "number": 9,
-                "features": [
-                  7
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "771c0f30-5b1e-4164-8ea2-89f40a289206",
-                    "date": "2026-12-17T11:30:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43594
-                  },
-                  {
-                    "id": "f6b444f4-d92f-4ccf-8ba4-32b973df28c4",
-                    "date": "2026-12-17T18:40:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43594
-                  },
-                  {
-                    "id": "35c3904f-597c-47b4-ac1a-2f25a6247189",
-                    "date": "2026-12-17T22:10:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43594
-                  }
-                ]
-              },
-              {
-                "number": 9,
-                "features": [
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "357a4ac9-630d-42df-b7e1-ea00b6be02c3",
-                    "date": "2026-12-17T15:10:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43595
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "date": "2026-12-18T01:00:00",
             "rooms": [
               {
@@ -223,14 +137,14 @@
                     "id": "d2c50b17-60e5-4f93-8a02-6df6280a8eb7",
                     "date": "2026-12-18T13:00:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43604
                   },
                   {
                     "id": "f69083b3-124b-414c-8a92-f5c675698d28",
                     "date": "2026-12-18T16:40:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43604
                   },
                   {
@@ -253,7 +167,7 @@
                     "id": "d599d671-ea29-4827-a717-ee8488c72421",
                     "date": "2026-12-18T11:10:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 44816
                   }
                 ]
@@ -269,7 +183,7 @@
                     "id": "2c78f170-4683-4b36-bb9f-2aa2e5a85179",
                     "date": "2026-12-18T11:30:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43594
                   },
                   {
@@ -299,7 +213,7 @@
                     "id": "965b0b66-c4a5-4e16-9d49-d61b7e6c6ffb",
                     "date": "2026-12-18T15:10:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43595
                   }
                 ]
@@ -854,27 +768,6 @@
         },
         "dates": [
           {
-            "date": "2026-12-17T01:00:00",
-            "rooms": [
-              {
-                "number": 5,
-                "features": [
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "d0643794-0c93-4406-abb2-91c9fad23cb2",
-                    "date": "2026-12-17T10:20:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 44682
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "date": "2026-12-18T01:00:00",
             "rooms": [
               {
@@ -888,7 +781,7 @@
                     "id": "526d26fa-96ae-4410-8ff0-19e713d52645",
                     "date": "2026-12-18T10:20:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 44682
                   }
                 ]
@@ -1057,27 +950,6 @@
           "sessionType": []
         },
         "dates": [
-          {
-            "date": "2026-12-17T01:00:00",
-            "rooms": [
-              {
-                "number": 4,
-                "features": [
-                  7
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "b6699e5d-6469-4602-ac1d-381c9403fb5a",
-                    "date": "2026-12-17T22:50:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 44283
-                  }
-                ]
-              }
-            ]
-          },
           {
             "date": "2026-12-18T01:00:00",
             "rooms": [
@@ -1455,28 +1327,6 @@
         },
         "dates": [
           {
-            "date": "2026-12-17T01:00:00",
-            "rooms": [
-              {
-                "number": 3,
-                "features": [
-                  1,
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "9f6ea091-2621-45c0-90ad-04e0818cb3e0",
-                    "date": "2026-12-17T10:30:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 44796
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "date": "2026-12-18T01:00:00",
             "rooms": [
               {
@@ -1491,7 +1341,7 @@
                     "id": "8ebd9f51-5d42-4951-9859-4b37fb74eb22",
                     "date": "2026-12-18T10:30:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 44796
                   }
                 ]
@@ -1666,329 +1516,6 @@
         },
         "dates": [
           {
-            "date": "2026-12-17T01:00:00",
-            "rooms": [
-              {
-                "number": 1,
-                "features": [
-                  6
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "d1f2fe5c-6a01-4134-aa0a-4e4fe0a116ec",
-                    "date": "2026-12-17T11:50:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43946
-                  },
-                  {
-                    "id": "49e297bc-0c97-426a-b55d-e7a1e3551723",
-                    "date": "2026-12-17T15:20:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43946
-                  },
-                  {
-                    "id": "c9c13eaa-6a0f-411d-889d-6f15b97182dc",
-                    "date": "2026-12-17T18:50:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43946
-                  },
-                  {
-                    "id": "ee169ac2-fa81-476e-8cea-a62099979652",
-                    "date": "2026-12-17T22:20:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43946
-                  }
-                ]
-              },
-              {
-                "number": 2,
-                "features": [
-                  1,
-                  6,
-                  10,
-                  2
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "cca9627c-2788-4c4f-b440-ec483147f3cc",
-                    "date": "2026-12-17T10:15:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 44123
-                  },
-                  {
-                    "id": "a4caa260-9236-45ca-aa1f-5a155713fb16",
-                    "date": "2026-12-17T13:45:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 44123
-                  }
-                ]
-              },
-              {
-                "number": 2,
-                "features": [
-                  1,
-                  10,
-                  2,
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "4d55acbe-effe-41a6-8bdf-a4bdcdcd5312",
-                    "date": "2026-12-17T17:15:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 44074
-                  }
-                ]
-              },
-              {
-                "number": 2,
-                "features": [
-                  1,
-                  6,
-                  10,
-                  2
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "359ccd9a-1803-4b3a-9f31-fb8ba5ae1230",
-                    "date": "2026-12-17T20:45:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 44083
-                  }
-                ]
-              },
-              {
-                "number": 4,
-                "features": [
-                  6
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "cfb9385e-6fcd-43ab-99c0-bb65ec28e4d9",
-                    "date": "2026-12-17T12:30:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43948
-                  },
-                  {
-                    "id": "fb112304-bddd-4639-a976-8294b4e71e2b",
-                    "date": "2026-12-17T16:00:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43948
-                  },
-                  {
-                    "id": "d3146214-3022-4b3b-84b9-6ceae4f2196c",
-                    "date": "2026-12-17T19:30:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43948
-                  }
-                ]
-              },
-              {
-                "number": 5,
-                "features": [
-                  6
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "9d133b1f-340a-4550-9d0a-2068bdf0e53e",
-                    "date": "2026-12-17T12:50:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43951
-                  },
-                  {
-                    "id": "bea7262e-4755-4fac-91a5-6c67f101563c",
-                    "date": "2026-12-17T16:20:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43951
-                  },
-                  {
-                    "id": "c963bf1d-1716-456f-92fc-5a6c0ebebeea",
-                    "date": "2026-12-17T19:50:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43951
-                  },
-                  {
-                    "id": "b8059144-14c5-460a-aa87-90ac806951ee",
-                    "date": "2026-12-17T23:20:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43951
-                  }
-                ]
-              },
-              {
-                "number": 6,
-                "features": [
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "6dd1811b-3d10-410c-bcbc-33d1e6af6e2c",
-                    "date": "2026-12-17T15:00:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43931
-                  },
-                  {
-                    "id": "ab59785d-ab21-4e16-87f0-bdcb2bce1d31",
-                    "date": "2026-12-17T18:20:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43931
-                  },
-                  {
-                    "id": "b0f962ee-5874-4b7e-a95b-47b3264542ef",
-                    "date": "2026-12-17T21:50:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43931
-                  }
-                ]
-              },
-              {
-                "number": 7,
-                "features": [
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "0358e984-d28f-4b73-b048-2e490c18e843",
-                    "date": "2026-12-17T12:10:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43935
-                  },
-                  {
-                    "id": "7bb9e134-218c-4a6c-8b43-23f060897380",
-                    "date": "2026-12-17T15:40:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43935
-                  },
-                  {
-                    "id": "22462871-c28f-4d63-9b41-e093a8d404f4",
-                    "date": "2026-12-17T19:10:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43935
-                  },
-                  {
-                    "id": "d17a64f7-7401-4ab4-a98e-afd834a478a1",
-                    "date": "2026-12-17T22:40:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43935
-                  }
-                ]
-              },
-              {
-                "number": 8,
-                "features": [
-                  6
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "13f9a35d-f043-428f-98e3-54735d1c39b6",
-                    "date": "2026-12-17T11:00:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43945
-                  },
-                  {
-                    "id": "b089302b-5961-461f-a69d-d6ba0d3a74f0",
-                    "date": "2026-12-17T14:30:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43945
-                  },
-                  {
-                    "id": "025d2a28-f985-429c-8eb8-bea56b5a5718",
-                    "date": "2026-12-17T18:00:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43945
-                  },
-                  {
-                    "id": "6db8c514-e6d7-4764-b69e-11a9e6b542d9",
-                    "date": "2026-12-17T21:30:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43945
-                  }
-                ]
-              },
-              {
-                "number": 10,
-                "features": [
-                  7
-                ],
-                "audio": 20,
-                "sessions": [
-                  {
-                    "id": "bf7a90a7-ceeb-45da-bf63-1a01cb3dc3d8",
-                    "date": "2026-12-17T10:40:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43929
-                  },
-                  {
-                    "id": "c9d7e32f-129f-4132-801c-cc9a1d007d62",
-                    "date": "2026-12-17T17:40:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43929
-                  }
-                ]
-              },
-              {
-                "number": 10,
-                "features": [
-                  7
-                ],
-                "audio": 30,
-                "sessions": [
-                  {
-                    "id": "f605d9e4-8d8c-4978-9932-904cd4d71c1d",
-                    "date": "2026-12-17T14:10:00",
-                    "hybrid": false,
-                    "expired": true,
-                    "moviePrintCode": 43928
-                  },
-                  {
-                    "id": "12b813ac-53ae-4cc7-83a7-6b31bc684e73",
-                    "date": "2026-12-17T21:10:00",
-                    "hybrid": false,
-                    "expired": false,
-                    "moviePrintCode": 43928
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "date": "2026-12-18T01:00:00",
             "rooms": [
               {
@@ -2002,14 +1529,14 @@
                     "id": "d83b2d82-19fb-40ad-a089-74555e81c16e",
                     "date": "2026-12-18T11:50:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43946
                   },
                   {
                     "id": "999f9fe8-2bc5-496c-a348-772337dbc5d8",
                     "date": "2026-12-18T15:20:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43946
                   },
                   {
@@ -2042,14 +1569,14 @@
                     "id": "ead46ce1-703c-4b6a-aa9c-bbe0855500a9",
                     "date": "2026-12-18T10:15:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 44123
                   },
                   {
                     "id": "d7fda70d-d6c9-42b5-a656-dc026b94ac7f",
                     "date": "2026-12-18T13:45:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 44123
                   }
                 ]
@@ -2068,7 +1595,7 @@
                     "id": "e6ddade6-fa9d-463b-b3d8-4621572be69a",
                     "date": "2026-12-18T17:15:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 44074
                   }
                 ]
@@ -2103,14 +1630,14 @@
                     "id": "66be339a-1a4b-4e26-83fa-0caf6398ed05",
                     "date": "2026-12-18T12:30:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43948
                   },
                   {
                     "id": "bd6ece8e-8bcc-448a-ac37-8fc3361f2ac3",
                     "date": "2026-12-18T16:00:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43948
                   },
                   {
@@ -2133,14 +1660,14 @@
                     "id": "cdffb8da-16a1-4bfa-834c-a5f2187ee7d7",
                     "date": "2026-12-18T12:50:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43951
                   },
                   {
                     "id": "90ab7501-22e4-47bb-9c43-a30a107a85d5",
                     "date": "2026-12-18T16:20:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43951
                   },
                   {
@@ -2170,7 +1697,7 @@
                     "id": "b8f876e0-5fe9-4291-95d9-aca0806fea82",
                     "date": "2026-12-18T15:00:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43931
                   },
                   {
@@ -2200,14 +1727,14 @@
                     "id": "dcd0304d-1c59-48eb-8f30-15230a08ef91",
                     "date": "2026-12-18T12:10:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43935
                   },
                   {
                     "id": "0ccd9c35-6800-4f3e-a8be-f542c0a68ad8",
                     "date": "2026-12-18T15:40:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43935
                   },
                   {
@@ -2237,14 +1764,14 @@
                     "id": "a2872e58-c809-44ad-a64e-e9a4c46c14db",
                     "date": "2026-12-18T11:00:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43945
                   },
                   {
                     "id": "d03da226-dc60-48e9-a5a4-1ff018e8e037",
                     "date": "2026-12-18T14:30:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43945
                   },
                   {
@@ -2274,7 +1801,7 @@
                     "id": "0acac08e-f07c-4acb-a1a9-afab895bc45a",
                     "date": "2026-12-18T10:40:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43929
                   },
                   {
@@ -2297,7 +1824,7 @@
                     "id": "b01abff9-5355-4d8c-890d-7f74cabeef2d",
                     "date": "2026-12-18T14:10:00",
                     "hybrid": false,
-                    "expired": false,
+                    "expired": true,
                     "moviePrintCode": 43928
                   },
                   {

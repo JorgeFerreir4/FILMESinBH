@@ -21,28 +21,57 @@ cinema = dado["theaterName"]
 
 filmes = dado["movies"]
 
+sessoesPorFilme= {}
+filmes_por_dia = {}
+
+dias = []
 for item in filmes:
-    #filme = item["movie"]
-    nome = item["movie"]["name"]
+    filme = item["movie"]
+    nome = filme["name"]
     datas = item["dates"]
+
     for data in datas:
-        dia = data["date"]
+        dia = data["date"].split("T")[0]
         salas = data["rooms"]
-        print(dia, " | ")
-        print("\n")
+
+        #salva os dias pra juntas os filmes por dia
+        if dia not in dias:
+            dias.append(dia)
+
         for sala in salas:
             sessoes = sala["sessions"]
             for sessao in sessoes:
-                expirado = sessao["expired"]
-                horario = sessao["date"]
-                if(expirado == False):
-                    print(nome, " | ", horario)
+                dataDoFilme = sessao["date"].split("T")[0]
+                if sessao["expired"] == False:
+                    filmeNaLista = sessoesPorFilme.setdefault(nome, {})
+                    filmeNaLista = {
+                        "dados" : {
+                            "data": ,
+                            "cinema":,
+                            "titulo": ,
+                            "genero": ,
+                            "classificacao":,
+                            "sala": ,
+                            "horario": ,
+                            "idioma": ,
+                            "formato": ,
+                            "imax": ,
+                            "link_ingresso": 
+                        },
+                        "sessoes": []
 
-                    
-
-
-
+                    }
+                    filmeNaLista.append(sessao)
     
+
+filmesExistentes = []
+for data in dias:
+    filmes_por_dia.setdefault(data, [])
+    for filme, informaçoes in sessoesPorFilme.items():  
+        for informaçao in informaçoes:
+            diaDoFilme = informaçao["date"].split("T")[0]
+            horario = informaçao["date"].split("T")[1]
+print(sessoesPorFilme)    
 
 with open("filmes do cinemark.json", "w", encoding="utf-8") as f:
     json.dump(dados, f, ensure_ascii=False, indent=2)
