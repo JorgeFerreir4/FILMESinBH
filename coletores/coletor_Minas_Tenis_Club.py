@@ -1,75 +1,81 @@
-import requests
-from bs4 import BeautifulSoup
-import json
+import re
 from datetime import datetime
 
-#PADRAO DE DATA DO SITE, PARA MELHOR ORDENAÇÂO
-data_site = "11/12/2026"
-#MOSTA COMO TA A DATA, PARA RECONHECER QUANDO MUDAR ANTES DE MANDAR PRO JSON
-#NA FORMATAÇÂO CORRETA:
-data_obj = datetime.strptime(data_site, "%d/%m/%Y")
+import requests
+from bs4 import BeautifulSoup
 
-def coletar_minas():
-    headers = {
-        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-        "Accept-Language": "pt-BR,pt;q=0.9",
-    }
+URL = "https://minastenisclube.com.br/cultura/cinema/"
 
-    url = "https://minastenisclube.com.br/cultura/cinema/"
-    resp = requests.get(url, headers = headers)
-    
-    soup = BeautifulSoup(resp.text, 'html.parser')
-    secaoPorDia = soup.select(".sessoes-dia")
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+    "Accept-Language": "pt-BR,pt;q=0.9",
+}
 
+
+def normalizar_classificacao(alt: str | None) -> str | None:
+    """'Classificação 12 Anos' -> '12'; 'Classificação Livre' -> 'L'."""
+    if not alt:
+        return None
+    if "livre" in alt.lower():
+        return "L"
+    m = re.search(r"\d+", alt)
+    return m.group() if m else None
+
+
+def coletar() -> list[dict]:
+    resp = requests.get(URL, headers=HEADERS, timeout=15)
+    resp.raise_for_status()
+
+    soup = BeautifulSoup(resp.text, "html.parser")
     sessoes = []
 
-    for secao in secaoPorDia:
+    for secao in soup.select(".sessoes-dia"):
+        data_raw = secao.get("data-data")
+        if not data_raw:
+            continue
 
-        data  = secao.get("data-data")#DATA NO FORMATO %d/%m/%Y
-        #TRASNFORMA A DATA EM UM OBJ O QUAL SABE OQ È DIA,MES e ANO
-        data = datetime.strptime(data, "%d/%m/%Y")
-        data2 = data.strftime("%Y-%m-%d")#DATA NO FORMATO CORRETO Y/M/D
+        data_iso = datetime.strptime(data_raw, "%d/%m/%Y").strftime("%Y-%m-%d")
 
-        #TODOS OS FILME DE UM DETERMINADO DIA
-        filmes = secao.select(".sessao-info")
+        for bloco in secao.select(".sessao-info"):
+            titulo_el = bloco.select_one(".cinema-col-1 h4 a")
+            genero_el = bloco.select_one(".cinema-info-inline > div")
+            classificacao_el = bloco.select_one(".cinema-info-inline img")
+            sala_el = bloco.select_one(".cinema-col-2 > div .salas")
 
+            if titulo_el is None:
+                continue  # sem título não dá para montar a sessão
 
-        for filme in filmes:
+            nome = titulo_el.get_text(strip=True)
+            link = titulo_el.get("href") or URL
+            genero = genero_el.get_text(strip=True) if genero_el else None
+            classificacao = normalizar_classificacao(
+                classificacao_el.get("alt") if classificacao_el else None
+            )
+            sala = sala_el.get_text(strip=True) if sala_el else None
 
-            #TODOS OS HRR DE UM FIME SE TIVER MAIS DE UM
-            horarios = filme.select(".cinema-col-2 .horario")
+            for hora in bloco.select(".cinema-col-2 .horario"):
+                texto = hora.get_text(strip=True)
+                m = re.search(r"(\d{1,2})\s*[h:]\s*(\d{2})?", texto)
+                if not m:
+                    continue
+                horario = f"{int(m.group(1)):02d}:{m.group(2) or '00'}"
 
-            for hora in horarios:
-                horario = hora.get_text(strip=True)
-                nome = filme.select_one(".cinema-col-1 h4 a").get_text(strip=True)
-                genero = filme.select_one(".cinema-info-inline > div").get_text(strip=True)
-                classificacao = filme.select_one(".cinema-info-inline img").get("alt")
-                sala_el = filme.select_one(".cinema-col-2 > div .salas")
-                sala = sala_el.get_text(strip=True) if sala_el else "Sala não informada"
-                print(nome," | ", horario," | ", sala)
+                sessoes.append({
+                    "data": data_iso,
+                    "cinema": "Minas Tênis Clube",
+                    "filme": nome,
+                    "genero": genero or None,
+                    "classificacao": classificacao,
+                    "sala": sala or None,
+                    "horario": horario,
+                    "idioma": None,
+                    "formato": None,
+                    "link_ingresso": link,
+                })
 
-                sessao = {
-                "data": data2,
-                "cinema": "Minas Tênis Clube",
-                "titulo": nome,
-                "genero": genero,
-                "classificacao": classificacao,
-                "sala": sala,
-                "horario": horario,
-                "idioma": None,
-                "formato": None,
-                "imax": None,
-                "link_ingresso": url,
-                }
-                sessoes.append(sessao)
-        
-        print("\n")
-        print("\n")
     return sessoes
 
-todas = coletar_minas()
 
-with open("filmes.json", "w", encoding="utf-8") as f:
-    json.dump(todas, f, ensure_ascii=False, indent=2)
-
-
+if __name__ == "__main__":
+    resultado = coletar()
+    print(f"Total de sessões coletadas (Minas): {len(resultado)}")
