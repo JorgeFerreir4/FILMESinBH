@@ -1,50 +1,16 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Filmes em BH — Programação</title>
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filmes em BH</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topo">
-    <div class="container">
-      <h1>Filmes em BH</h1>
-      <p class="subtitulo">Sessões e horários atualizados a partir do seu <code>filmes.json</code></p>
-    </div>
-  </header>
-
-  <main class="container">
-    <section class="controles" aria-label="Filtros">
-      <div class="campo">
-        <label for="busca-filme">Buscar filme</label>
-        <input
-          id="busca-filme"
-          type="search"
-          placeholder="Ex.: Shrek..."
-          autocomplete="off"
-        />
-      </div>
-
-      <div class="campo">
-        <label for="filtro-cinema">Cinema</label>
-        <select id="filtro-cinema">
-          <option value="todos">Todos os cinemas</option>
-        </select>
-      </div>
-
-      <div class="campo">
-        <label for="filtro-data">Data</label>
-        <select id="filtro-data">
-          <option value="todas">Todas as datas</option>
-        </select>
-      </div>
-    </section>
-
-    <p id="resumo" class="resumo"></p>
-    <section id="lista-filmes" class="grade-filmes"></section>
-  </main>
-
-  <script type="module" src="./app.js?v=2"></script>
+  <h1>Filmes em BH</h1>
+  <div id="abas"></div>
+  <div id="filmes"></div>
+  <script src="app.js"></script>
+  <div id="filmes"></div>
 </body>
 </html>
